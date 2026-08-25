@@ -68,3 +68,8 @@ export async function getAllNotes(): Promise<NoteRecord[]> {
 
   return notes.sort((a, b) => b.dateTime.localeCompare(a.dateTime));
 }
+
+export async function getNoteBySlug(slug: string): Promise<NoteRecord | undefined> {
+  const notes = await getAllNotes();
+  return notes.find((note) => note.slug === slug);
+}
