@@ -1,6 +1,6 @@
 ---
 title: "I don't know"
-author: Jo Nguyen
+author: jo
 date: 2026-06-03T22:37:00+07:00
 ---
 *This message does not have anything to do with the problem we had before. My jealousy is my own accountability, and I totally understand that. This message is simply my question to you – and to the future of us – when there is a gap in our emotional capacity, especially during the future LDR.*

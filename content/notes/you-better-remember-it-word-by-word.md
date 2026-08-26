@@ -1,6 +1,6 @@
 ---
 title: (you better remember it word by word)
-author: Jo
+author: jo
 date: 2026-07-11T14:00:00+07:00
 ---
 To tnam,
